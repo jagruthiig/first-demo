@@ -18,6 +18,10 @@ Built with semantic HTML, modern CSS, and vanilla JavaScript. No framework runti
 
 Project summaries describe implemented capabilities and avoid claiming unverified model accuracy or production readiness. Each repository contains its own setup instructions and limitations.
 
+## Skills shown on the portfolio
+
+The Languages section lists **Python and SQL**. Frameworks and technologies shown in project cards describe the tools used by those projects; they are not intended to imply expert-level proficiency in every listed technology.
+
 ## Website sections
 
 - **Introduction:** short profile and links to projects and GitHub.
